@@ -45,6 +45,8 @@
             this.cbMonth = new System.Windows.Forms.ComboBox();
             this.cbYear = new System.Windows.Forms.ComboBox();
             this.registerStudent = new System.Windows.Forms.Button();
+            this.label6 = new System.Windows.Forms.Label();
+            this.cbPrograms = new System.Windows.Forms.ComboBox();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -52,12 +54,12 @@
             // 
             this.header.AutoSize = true;
             this.header.BackColor = System.Drawing.Color.Transparent;
-            this.header.Font = new System.Drawing.Font("Solid Edge Stencil", 18.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.header.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.header.ForeColor = System.Drawing.Color.PaleGreen;
             this.header.Location = new System.Drawing.Point(7, 19);
             this.header.Margin = new System.Windows.Forms.Padding(3, 10, 3, 5);
             this.header.Name = "header";
-            this.header.Size = new System.Drawing.Size(315, 30);
+            this.header.Size = new System.Drawing.Size(315, 28);
             this.header.TabIndex = 0;
             this.header.Text = "Student Registration Form";
             // 
@@ -144,7 +146,7 @@
             this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.label4.Location = new System.Drawing.Point(17, 279);
+            this.label4.Location = new System.Drawing.Point(9, 277);
             this.label4.Margin = new System.Windows.Forms.Padding(3, 10, 10, 10);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(73, 18);
@@ -157,7 +159,7 @@
             this.radioMale.BackColor = System.Drawing.Color.Transparent;
             this.radioMale.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.radioMale.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.radioMale.Location = new System.Drawing.Point(103, 277);
+            this.radioMale.Location = new System.Drawing.Point(98, 275);
             this.radioMale.Margin = new System.Windows.Forms.Padding(3, 3, 10, 3);
             this.radioMale.Name = "radioMale";
             this.radioMale.Size = new System.Drawing.Size(63, 22);
@@ -172,7 +174,7 @@
             this.radioFemale.BackColor = System.Drawing.Color.Transparent;
             this.radioFemale.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.radioFemale.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.radioFemale.Location = new System.Drawing.Point(179, 277);
+            this.radioFemale.Location = new System.Drawing.Point(174, 275);
             this.radioFemale.Margin = new System.Windows.Forms.Padding(3, 3, 10, 3);
             this.radioFemale.Name = "radioFemale";
             this.radioFemale.Size = new System.Drawing.Size(84, 22);
@@ -187,7 +189,7 @@
             this.label5.BackColor = System.Drawing.Color.Transparent;
             this.label5.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.ForeColor = System.Drawing.Color.DarkSlateGray;
-            this.label5.Location = new System.Drawing.Point(17, 336);
+            this.label5.Location = new System.Drawing.Point(9, 315);
             this.label5.Margin = new System.Windows.Forms.Padding(3, 10, 10, 10);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(113, 18);
@@ -203,9 +205,9 @@
             this.cbDay.ForeColor = System.Drawing.Color.Silver;
             this.cbDay.FormattingEnabled = true;
             this.cbDay.IntegralHeight = false;
-            this.cbDay.Location = new System.Drawing.Point(20, 368);
+            this.cbDay.Location = new System.Drawing.Point(12, 347);
             this.cbDay.Name = "cbDay";
-            this.cbDay.Size = new System.Drawing.Size(70, 26);
+            this.cbDay.Size = new System.Drawing.Size(78, 26);
             this.cbDay.TabIndex = 6;
             this.cbDay.Text = "Day";
             // 
@@ -218,9 +220,9 @@
             this.cbMonth.ForeColor = System.Drawing.Color.Silver;
             this.cbMonth.FormattingEnabled = true;
             this.cbMonth.IntegralHeight = false;
-            this.cbMonth.Location = new System.Drawing.Point(103, 368);
+            this.cbMonth.Location = new System.Drawing.Point(103, 347);
             this.cbMonth.Name = "cbMonth";
-            this.cbMonth.Size = new System.Drawing.Size(87, 26);
+            this.cbMonth.Size = new System.Drawing.Size(113, 26);
             this.cbMonth.TabIndex = 7;
             this.cbMonth.Text = "Month";
             // 
@@ -233,9 +235,9 @@
             this.cbYear.ForeColor = System.Drawing.Color.Silver;
             this.cbYear.FormattingEnabled = true;
             this.cbYear.IntegralHeight = false;
-            this.cbYear.Location = new System.Drawing.Point(203, 368);
+            this.cbYear.Location = new System.Drawing.Point(222, 347);
             this.cbYear.Name = "cbYear";
-            this.cbYear.Size = new System.Drawing.Size(87, 26);
+            this.cbYear.Size = new System.Drawing.Size(100, 26);
             this.cbYear.TabIndex = 8;
             this.cbYear.Text = "Year";
             // 
@@ -246,7 +248,7 @@
             this.registerStudent.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.registerStudent.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.registerStudent.ForeColor = System.Drawing.Color.White;
-            this.registerStudent.Location = new System.Drawing.Point(20, 440);
+            this.registerStudent.Location = new System.Drawing.Point(12, 467);
             this.registerStudent.Name = "registerStudent";
             this.registerStudent.Size = new System.Drawing.Size(302, 49);
             this.registerStudent.TabIndex = 9;
@@ -254,13 +256,41 @@
             this.registerStudent.UseVisualStyleBackColor = false;
             this.registerStudent.Click += new System.EventHandler(this.button1_Click);
             // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.BackColor = System.Drawing.Color.Transparent;
+            this.label6.Font = new System.Drawing.Font("Arial Rounded MT Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.DarkSlateGray;
+            this.label6.Location = new System.Drawing.Point(12, 387);
+            this.label6.Margin = new System.Windows.Forms.Padding(3, 10, 10, 10);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(149, 18);
+            this.label6.TabIndex = 10;
+            this.label6.Text = "Program to apply:";
+            // 
+            // cbPrograms
+            // 
+            this.cbPrograms.BackColor = System.Drawing.Color.DarkSlateGray;
+            this.cbPrograms.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.cbPrograms.Font = new System.Drawing.Font("Arial Rounded MT Bold", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cbPrograms.ForeColor = System.Drawing.Color.Silver;
+            this.cbPrograms.FormattingEnabled = true;
+            this.cbPrograms.Location = new System.Drawing.Point(12, 418);
+            this.cbPrograms.Name = "cbPrograms";
+            this.cbPrograms.Size = new System.Drawing.Size(310, 23);
+            this.cbPrograms.TabIndex = 11;
+            this.cbPrograms.Text = "Program";
+            // 
             // frmStudentRegistration
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(334, 511);
+            this.ClientSize = new System.Drawing.Size(334, 533);
+            this.Controls.Add(this.cbPrograms);
+            this.Controls.Add(this.label6);
             this.Controls.Add(this.registerStudent);
             this.Controls.Add(this.cbYear);
             this.Controls.Add(this.cbMonth);
@@ -299,6 +329,8 @@
         public System.Windows.Forms.TextBox lastNameTextbox;
         public System.Windows.Forms.TextBox firstNameTextbox;
         public System.Windows.Forms.TextBox midleNameTextbox;
+        private System.Windows.Forms.Label label6;
+        public System.Windows.Forms.ComboBox cbPrograms;
     }
 }
 
