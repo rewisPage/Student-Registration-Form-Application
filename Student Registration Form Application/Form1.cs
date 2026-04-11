@@ -48,39 +48,78 @@ namespace Student_Registration_Form_Application
             }
         }
 
+        // Method 1: Displays full information (First, Middle, Last, Gender, DOB, Program)
+        private void DisplayStudentInfo(string firstName, string middleName, string lastName, string gender, string dateOfBirth, string program)
+        {
+            string message = "Student name: " + firstName + " " + middleName + " " + lastName + "\n" +
+                             "Gender: " + gender + "\n" +
+                             "Date of birth: " + dateOfBirth + "\n" +
+                             "Program: " + program;
+
+            MessageBox.Show(message, "Student Registration");
+        }
+
+        // Method 2: Displays Full Name and Program only
+        private void DisplayStudentInfo(string firstName, string middleName, string lastName, string program)
+        {
+            string message = "Student name: " + firstName + " " + middleName + " " + lastName + "\n" +
+                             "Program: " + program;
+
+            MessageBox.Show(message, "Student Registration");
+        }
+
+        // Method 3: Displays First Name, Last Name, and Program only
+        private void DisplayStudentInfo(string firstName, string lastName, string program)
+        {
+            string message = "Student name: " + firstName + " " + lastName + "\n" +
+                             "Program: " + program;
+
+            MessageBox.Show(message, "Student Registration");
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
             String firstName = firstNameTextbox.Text;
             String lastName = lastNameTextbox.Text;
             String middleName = midleNameTextbox.Text;
-            String gender="";
+            String gender = "";
             String dateOfBirth = cbDay.Text + "/" + cbMonth.Text + "/" + cbYear.Text;
             String program = cbPrograms.Text;
 
             if (string.IsNullOrEmpty(firstName) && string.IsNullOrEmpty(lastName) && string.IsNullOrEmpty(middleName))
             {
-                // All fields are filled, proceed with processing
                 MessageBox.Show("Please fill in all the fields.", "Error");
                 return;
             }
-
             else
             {
                 if (radioMale.Checked == true)
                 {
                     gender = "Male";
                 }
-
                 else if (radioFemale.Checked == true)
                 {
                     gender = "Female";
                 }
 
-                String result = "Student Name: " + firstName + " " + middleName + " " + lastName +
-                    "\nGender: " + gender +
-                    "\nDate of Birth: " + dateOfBirth +
-                    "\nProgram: " + program;
-                MessageBox.Show(result, "Student Information");
+                DisplayStudentInfo(firstName, middleName, lastName, gender, dateOfBirth, program);
+
+                DisplayStudentInfo(firstName, middleName, lastName, program);
+
+                DisplayStudentInfo(firstName, lastName, program);
+            }
+        }
+
+        private void browse_btn_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.Filter = "Image Files|*.jpg;*.jpeg;*.png;*.bmp;*.gif";
+            openFileDialog1.Title = "Select a Student Photo";
+
+            if (openFileDialog1.ShowDialog() == DialogResult.OK)
+            {
+                pictureBox1.Image = Image.FromFile(openFileDialog1.FileName);
+
+                pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             }
         }
     }
